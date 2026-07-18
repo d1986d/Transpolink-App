@@ -1,0 +1,477 @@
+<resources>
+    <string name="app_name">Transpolink</string>
+
+    <!-- Generic -->
+    <string name="back">Back</string>
+    <string name="master_only_page">This page is for master mode only</string>
+    <string name="master_only_tab">This tab is for master mode only</string>
+
+    <!-- Tabs / bottom navigation -->
+    <string name="tab_logs">Logs</string>
+    <string name="tab_summary">Summary</string>
+    <string name="tab_client">Client</string>
+    <string name="tab_calendar">Calendar</string>
+
+    <!-- Logs screen -->
+    <string name="logs_title">Logs</string>
+    <string name="logs_new_log_hint">Tap New Log to add a trip.</string>
+    <string name="logs_new_log_button">New Log</string>
+    <string name="logs_last_log_label">Last log on sheet:</string>
+    <string name="logs_no_logs">No logs yet.</string>
+    <string name="logs_tab_logs">Logs</string>
+    <string name="logs_tab_fuel">Fuel</string>
+    <string name="logs_tab_expenses">Expenses</string>
+    <string name="logs_tab_view_all">View All</string>
+
+    <!-- Language popup on Logs header -->
+    <string name="lang_menu_title">Language</string>
+    <string name="lang_english">English</string>
+    <string name="lang_chinese">中文</string>
+
+    <!-- Summary screen -->
+    <string name="summary_title">Summary</string>
+    <string name="summary_tab_company">Company</string>
+    <string name="summary_tab_fuel">Fuel</string>
+    <string name="summary_tab_drivers">Drivers</string>
+    <string name="summary_tab_shareholders">Shareholders</string>
+    <string name="summary_company_main">Main Summary (MOP)</string>
+    <string name="summary_year">Year</string>
+    <string name="summary_car_plate">Car Plate</string>
+    <string name="summary_totals_for">Totals for %1$s (%2$s)</string>
+    <string name="summary_totals_for_month">Totals for %1$s / %2$s (%3$s)</string>
+    <string name="summary_no_data">No summary data for this selection.</string>
+    <string name="summary_gross">Gross (MOP)</string>
+    <string name="summary_cost_no_fuel">Costs w/o Fuel (MOP)</string>
+    <string name="summary_fuel_cost">Fuel Cost (MOP)</string>
+    <string name="summary_total_expenses">Total Expenses (MOP)</string>
+    <string name="summary_net_profit">Net Profit (MOP)</string>
+    <string name="summary_fuel_title">Gasoline Analysis (MOP)</string>
+    <string name="summary_month">Month</string>
+
+    <!-- Client screen -->
+    <string name="client_title">Client Records</string>
+    <string name="client_loading">Loading clients...</string>
+    <string name="client_select_label">Select Client</string>
+    <string name="client_placeholder_loading">Loading clients...</string>
+    <string name="client_placeholder_tap">Tap to choose client</string>
+    <string name="client_no_client_selected">Select a client to see records.</string>
+    <string name="client_no_records">No records for this client.</string>
+    <string name="client_load_more">Load more</string>
+    <string name="client_showing_records">Showing %1$d record(s) for %2$s</string>
+    <string name="client_time">Time: %1$s - %2$s</string>
+    <string name="client_price">Price: %1$s</string>
+    <string name="client_total_cost">Total Cost: %1$s</string>
+    <string name="client_gross">Gross: %1$s</string>
+    <string name="client_profit">Profit: %1$s</string>
+    <string name="client_price_generic">%1$s: %2$s</string>
+    <string name="client_price_per_hour">Price per Hour</string>
+    <string name="client_price_label">Price</string>
+
+    <!-- Calendar screen -->
+    <string name="calendar_month_label">%1$s %2$d</string>
+    <string name="calendar_show_holidays">Show Macau holidays</string>
+    <string name="calendar_error_loading">Error loading calendar: %1$s</string>
+    <string name="calendar_events_for">Events for %1$s</string>
+    <string name="calendar_no_events">No events for this day.</string>
+    <string name="calendar_event_time">Time: %1$s - %2$s</string>
+    <string name="calendar_event_car">Car: %1$s</string>
+    <string name="calendar_event_driver">Driver: %1$s</string>
+    <string name="calendar_event_notes">Notes: %1$s</string>
+
+    <!-- Calendar extra strings for booking UI -->
+    <string name="calendar_time_not_set">Time not set</string>
+    <string name="calendar_driver_car_not_set">Driver / Car not set</string>
+    <string name="calendar_badge_cancelled">CANCELLED</string>
+    <string name="calendar_badge_outsourced">Outsourced</string>
+    <string name="calendar_badge_own_car">TranspoLink car</string>
+    <string name="calendar_badge_website">Website booking</string>
+
+    <string name="calendar_edit">Edit</string>
+    <string name="calendar_close">Close</string>
+    <string name="calendar_booking_title">Booking Details</string>
+
+    <string name="calendar_field_date">Date: %1$s</string>
+    <string name="calendar_field_type">Type: %1$s</string>
+    <string name="calendar_field_ownership">Ownership: %1$s</string>
+    <string name="calendar_field_start_time">Start time: %1$s</string>
+    <string name="calendar_field_end_time">End time: %1$s</string>
+    <string name="calendar_field_car_plate">Car plate: %1$s</string>
+    <string name="calendar_field_driver">Driver: %1$s</string>
+    <string name="calendar_field_pickup">Pickup: %1$s</string>
+    <string name="calendar_field_dropoff">Drop-off: %1$s</string>
+    <string name="calendar_field_start_location">Start location: %1$s</string>
+    <string name="calendar_field_client">Client: %1$s</string>
+    <string name="calendar_field_phone">Phone: %1$s</string>
+    <string name="calendar_field_status">Status: %1$s</string>
+    <string name="calendar_field_notes_label">Notes:</string>
+    <string name="calendar_field_calendar">Calendar: %1$s</string>
+
+    <string name="calendar_ownership_outsourced">Outsourced car</string>
+    <string name="calendar_ownership_own">TranspoLink car</string>
+
+    <!-- Admin settings (English) -->
+    <string name="admin_settings_title">Admin device settings</string>
+    <string name="admin_language_label">Language:</string>
+    <string name="admin_language_english">English</string>
+    <string name="admin_language_chinese">中文</string>
+    <string name="admin_role_label">Choose if this phone is a Master or User (Car) device:</string>
+    <string name="admin_device_master">This device is MASTER</string>
+    <string name="admin_user_mode_label">User (Car) mode:</string>
+    <string name="admin_car_plate">Car plate</string>
+    <string name="admin_reset_car_plate">Reset car plate</string>
+    <string name="admin_test_gps">Test GPS tracking</string>
+    <string name="admin_save_device_settings">Save device settings</string>
+    <string name="admin_remote_control_title">Remote control for cars</string>
+    <string name="admin_car_plate_to_control">Car plate to control</string>
+    <string name="admin_tracking_enabled">Tracking enabled for this car</string>
+    <string name="admin_gps_update_interval">GPS update interval: %1$d min</string>
+    <string name="admin_border_regions_label">Border regions (latitude and longitude rectangles):</string>
+    <string name="admin_hk_latitude_band">Hong Kong latitude band</string>
+    <string name="admin_hk_min_lat">HK min lat</string>
+    <string name="admin_hk_max_lat">HK max lat</string>
+    <string name="admin_hk_longitude_band">Hong Kong longitude band</string>
+    <string name="admin_hk_min_lng">HK min lng</string>
+    <string name="admin_hk_max_lng">HK max lng</string>
+    <string name="admin_macau_latitude_band">Macau latitude band</string>
+    <string name="admin_macau_min_lat">Macau min lat</string>
+    <string name="admin_macau_max_lat">Macau max lat</string>
+    <string name="admin_macau_longitude_band">Macau longitude band</string>
+    <string name="admin_macau_min_lng">Macau min lng</string>
+    <string name="admin_macau_max_lng">Macau max lng</string>
+    <string name="admin_china_rectangle">China rectangle (lat &amp; lng)</string>
+    <string name="admin_china_min_lat">China min lat</string>
+    <string name="admin_china_max_lat">China max lat</string>
+    <string name="admin_china_min_lng">China min lng</string>
+    <string name="admin_china_max_lng">China max lng</string>
+    <string name="admin_save_control">Save control for selected car</string>
+    <string name="admin_clear_offline_cars">Clear offline cars (older than 30 min)</string>
+
+    <!-- Logs confirmation dialog & list formatting -->
+    <string name="logs_confirm_date">Date: %1$s</string>
+    <string name="logs_confirm_car">Car: %1$s</string>
+    <string name="logs_confirm_driver">Driver: %1$s</string>
+    <string name="logs_confirm_price">Price: %1$s %2$s</string>
+
+    <string name="logs_list_header">%1$s | %2$s | %3$s</string>
+    <string name="logs_time_range">Time: %1$s - %2$s%3$s</string>
+    <string name="logs_by_hour_suffix"> (By Hour)</string>
+    <string name="logs_by_hour_service">By Hour service</string>
+    <string name="logs_price_line">Price: %1$s %2$s</string>
+    <string name="logs_costs_line">Costs - Driver: %1$s %2$s, Toll: %3$s %4$s, Other: %5$s %6$s</string>
+    <string name="logs_client_line">Client: %1$s</string>
+    <string name="logs_pickup_line">Pickup: %1$s</string>
+    <string name="logs_dropoff_line">Drop-off: %1$s</string>
+    <string name="logs_notes_line">Notes: %1$s</string>
+
+    <string name="logs_new_log_title">New Log</string>
+    <string name="logs_field_date">Date (yyyy-mm-dd)</string>
+    <string name="logs_field_car_plate">Car Plate</string>
+    <string name="logs_dialog_saved_title">Log saved</string>
+    <string name="logs_field_driver">Driver</string>
+    <string name="logs_field_client">Client (choose or type)</string>
+    <string name="logs_field_pickup">Pickup Address</string>
+    <string name="logs_field_dropoff">Drop-off Address</string>
+    <string name="logs_field_by_hour">By Hour?</string>
+    <string name="logs_field_start_time">Start Time (e.g. 10:00)</string>
+    <string name="logs_field_end_time">End Time (e.g. 12:00)</string>
+    <string name="logs_section_price">Price (K–L)</string>
+    <string name="logs_field_price_currency">Price Currency</string>
+    <string name="logs_field_price_amount">Hourly / Total Price</string>
+    <string name="logs_section_driver_cost">Driver Cost (O–P)</string>
+    <string name="logs_field_driver_cost">Driver Cost</string>
+    <string name="logs_field_driver_cost_currency">Driver Cost Currency</string>
+    <string name="logs_section_toll_cost">Toll Cost (Q–R)</string>
+    <string name="logs_field_toll_cost">Toll Cost</string>
+    <string name="logs_field_toll_cost_currency">Toll Cost Currency</string>
+    <string name="logs_section_other_cost">Other Cost (S–T)</string>
+    <string name="logs_field_other_cost">Other Cost</string>
+    <string name="logs_field_other_cost_currency">Other Cost Currency</string>
+    <string name="logs_field_notes">Notes (W)</string>
+    <string name="logs_button_cancel">Cancel</string>
+    <string name="logs_button_save">Save</string>
+
+    <!-- Fuel screen -->
+    <string name="fuel_title">Fuel Log</string>
+    <string name="fuel_field_date">Date (yyyy-mm-dd)</string>
+    <string name="fuel_field_car_plate">Car Plate (choose or type)</string>
+    <string name="fuel_field_currency">Currency</string>
+    <string name="fuel_field_amount">Amount</string>
+    <string name="fuel_field_litres_optional">Liters (optional)</string>
+    <string name="fuel_button_select_photo">Select / Take Photo</string>
+    <string name="fuel_receipt_selected">Receipt selected</string>
+    <string name="fuel_receipt_none">No receipt</string>
+    <string name="fuel_button_save">Save</string>
+    <string name="fuel_last_log_label">Last Fuel Log on Sheet:</string>
+    <string name="fuel_no_logs">No fuel logs yet.</string>
+    <string name="fuel_dialog_saved_title">Fuel log saved</string>
+    <string name="fuel_confirm_date">Date: %1$s</string>
+    <string name="fuel_confirm_car">Car: %1$s</string>
+    <string name="fuel_confirm_amount">Amount: %1$s %2$s</string>
+    <string name="fuel_confirm_litres">Liters: %1$s</string>
+    <string name="fuel_list_header">%1$s | %2$s</string>
+    <string name="fuel_list_amount">Amount: %1$s %2$s</string>
+    <string name="fuel_list_litres">Liters: %1$s</string>
+
+    <!-- Expenses screen -->
+    <string name="expenses_title">Expenses</string>
+    <string name="expenses_tab_office">Office / General</string>
+    <string name="expenses_tab_maintenance">Car Maintenance</string>
+
+    <string name="expenses_field_date">Date (yyyy-mm-dd)</string>
+    <string name="expenses_field_currency">Currency</string>
+    <string name="expenses_field_amount">Amount</string>
+    <string name="expenses_field_notes">Notes</string>
+
+    <string name="expenses_receipt_title">Receipt Photo (optional)</string>
+    <string name="expenses_button_select_photo">Select / Take Photo</string>
+    <string name="expenses_receipt_selected">Receipt selected</string>
+    <string name="expenses_receipt_none">No receipt</string>
+
+    <!-- Office expenses -->
+    <string name="expenses_office_title">Office / General Expense</string>
+    <string name="expenses_office_field_category">Category (e.g. Rent, Phone, etc.)</string>
+    <string name="expenses_office_field_description">Description</string>
+    <string name="expenses_button_save_office">Save Office Expense</string>
+    <string name="expenses_office_last_label">Last Office Expense on Sheet:</string>
+    <string name="expenses_office_last_line">%1$s | %2$s | %3$s %4$s</string>
+    <string name="expenses_office_last_mop">MOP: %1$s</string>
+    <string name="expenses_office_last_notes">Notes: %1$s</string>
+    <string name="expenses_office_saved_title">Office expense saved</string>
+    <string name="expenses_office_confirm_date">Date: %1$s</string>
+    <string name="expenses_office_confirm_category">Category: %1$s</string>
+    <string name="expenses_office_confirm_amount">Amount: %1$s %2$s</string>
+    <string name="expenses_office_confirm_mop">MOP: %1$s</string>
+
+    <!-- Maintenance expenses -->
+    <string name="expenses_maint_title">Car Maintenance Expense</string>
+    <string name="expenses_maint_field_car">Car Plate (choose or type)</string>
+    <string name="expenses_maint_field_category">Category (e.g. Tyres, Service, etc.)</string>
+    <string name="expenses_button_save_maint">Save Maintenance Expense</string>
+    <string name="expenses_maint_last_label">Last Maintenance Expense on Sheet:</string>
+    <string name="expenses_maint_last_line">%1$s | %2$s | %3$s | %4$s %5$s</string>
+    <string name="expenses_maint_last_mop">MOP: %1$s</string>
+    <string name="expenses_maint_last_notes">Notes: %1$s</string>
+    <string name="expenses_maint_saved_title">Maintenance expense saved</string>
+    <string name="expenses_maint_confirm_date">Date: %1$s</string>
+    <string name="expenses_maint_confirm_car">Car: %1$s</string>
+    <string name="expenses_maint_confirm_category">Category: %1$s</string>
+    <string name="expenses_maint_confirm_amount">Amount: %1$s %2$s</string>
+    <string name="expenses_maint_confirm_mop">MOP: %1$s</string>
+
+    <!-- Summary additions -->
+    <string name="summary_fuel_cost_total">Total Fuel Cost (MOP)</string>
+    <string name="summary_drivers_title">Driver Salary Summary (MOP)</string>
+    <string name="summary_driver_label">Driver</string>
+    <string name="summary_monthly_salary_title">Monthly Salary</string>
+    <string name="summary_month_header">Month #</string>
+    <string name="summary_driver_salary_header">Driver Salary (MOP)</string>
+    <string name="summary_total_label">Total:</string>
+
+    <string name="summary_shareholders_title">Shareholder Profit (Company Net, MOP)</string>
+    <string name="summary_shareholders_eurico_header">Eurico Profit</string>
+    <string name="summary_shareholders_dani_header">Dani Profit</string>
+    <string name="summary_shareholders_net_header">Net Profit</string>
+
+    <string name="refresh">Refresh</string>
+
+    <!-- Admin map and border logs -->
+    <string name="admin_map_title_unlocked">Admin – Live Map</string>
+    <string name="admin_map_title_locked">Admin – Enter master password</string>
+    <string name="admin_password_label">Master password</string>
+    <string name="admin_password_wrong">Wrong password</string>
+    <string name="admin_unlock_button">Unlock admin map</string>
+    <string name="admin_lock_now">Lock admin</string>
+    <string name="admin_locked_state">Admin locked</string>
+
+    <string name="admin_border_logs_title">Border crossing logs</string>
+    <string name="admin_border_logs_add_test">Add test border log</string>
+    <string name="admin_border_logs_empty">No border crossing logs found.</string>
+    <string name="admin_border_logs_notes_prefix">  Notes: %1$s</string>
+
+    <!-- Calendar edit dialog & delete confirm -->
+    <string name="calendar_booking_save">Save</string>
+    <string name="calendar_booking_delete">Delete</string>
+    <string name="calendar_booking_cancel">Cancel</string>
+    <string name="calendar_booking_new_title">New Booking</string>
+    <string name="calendar_booking_edit_title">Edit Booking</string>
+
+    <string name="calendar_edit_date">Date (yyyy-mm-dd)</string>
+    <string name="calendar_edit_ownership_label">Car ownership</string>
+    <string name="calendar_trip_one_way">One Way</string>
+    <string name="calendar_trip_by_hour">By Hour</string>
+    <string name="calendar_edit_trip_type_label">Service type</string>
+    <string name="calendar_edit_start_time">Start time (HH:mm)</string>
+    <string name="calendar_edit_end_time">End time (HH:mm, next day ok)</string>
+    <string name="calendar_edit_car_plate">Car plate (choose or type)</string>
+    <string name="calendar_edit_driver">Driver (choose or type)</string>
+    <string name="calendar_edit_pickup">Pickup address</string>
+    <string name="calendar_edit_dropoff">Drop-off address</string>
+    <string name="calendar_edit_start_location">Start location</string>
+    <string name="calendar_edit_client_name">Client name (optional)</string>
+    <string name="calendar_edit_client_phone">Client phone (optional)</string>
+    <string name="calendar_edit_notes">Notes (optional)</string>
+
+    <string name="calendar_delete_button">Delete</string>
+    <string name="calendar_cancel_button">Cancel</string>
+    <string name="calendar_delete_title">Delete booking</string>
+    <string name="calendar_delete_message">Are you sure you want to delete this booking?</string>
+
+    <!-- Calendar: holidays info line for selected day -->
+    <string name="calendar_holidays_line">Holidays: %1$s</string>
+
+    <!-- Admin live map: remaining labels -->
+    <string name="admin_live_map_header">Admin live map</string>
+    <string name="admin_refresh">Refresh</string>
+    <string name="admin_last_updated">Last updated: %1$s</string>
+    <string name="admin_last_updated_na">Last updated: n/a</string>
+    <string name="admin_lat_lng">Lat: %1$.6f, Lng: %2$.6f</string>
+    <string name="admin_lat_lng_na">Lat/Lng: n/a</string>
+    <string name="admin_remote_stale">Remote location older than 6 minutes, hiding marker</string>
+    <string name="admin_car_dropdown_label">Car plate to watch (Firebase)</string>
+    <string name="admin_no_cars_available">No cars available</string>
+
+    <!-- Device nickname & remote clear local car -->
+    <string name="admin_device_nickname_label">Device nickname (for admins)</string>
+    <string name="admin_user_device_nickname_label">Device nickname (visible to masters)</string>
+    <string name="admin_device_nickname_hint">e.g. Samsung S23 of Driver A</string>
+    <string name="admin_device_nickname_save">Save nickname</string>
+
+    <string name="admin_clear_local_car_button">Clear car plate on this device only</string>
+    <string name="admin_clear_local_car_title">Remove local car plate?</string>
+    <string name="admin_clear_local_car_message">Car plate will be cleared from this phone in %1$d second(s).</string>
+    <string name="admin_clear_local_car_confirm">Remove now</string>
+
+    <!-- Admin remote control region labels (extra for China lng) -->
+    <string name="admin_remote_control_china_min_lng">China min lng</string>
+    <string name="admin_remote_control_china_max_lng">China max lng</string>
+
+    <!-- Clear local car data button label -->
+    <string name="admin_clear_local_car_data">Clear selected car data</string>
+
+    <!-- Nickname toasts and remote control device labels -->
+    <string name="admin_device_nickname_saved">Device nickname saved</string>
+
+    <string name="admin_remote_devices_label">Remote devices</string>
+    <string name="admin_remote_devices_dropdown">Select device (ID or Nickname)</string>
+    <string name="admin_no_devices">No devices online</string>
+
+    <string name="admin_remote_nickname_label">Device name (for this device)</string>
+    <string name="admin_remote_nickname_saved">Device name saved</string>
+    <string name="admin_remote_nickname_save_button">Save device name</string>
+
+    <string name="view_more_20">Load 20 more</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Admin remote control short description label -->
+    <string name="admin_remote_control_settings_label">Remote control settings are applied via Firebase to user devices.</string>
+
+    <string name="logs_saving_message">Saving log…</string>
+    <string name="logs_saved_title">Log saved</string>
+
+    <string name="admin_remote_plate_warning_title">WARNING</string>
+    <string name="admin_remote_plate_warning_message">User need to restart app to Sync GPS Location</string>
+    <string name="admin_remote_plate_warning_confirm">OK</string>
+
+    <!-- Admin settings extra labels for role/device info and border regions -->
+    <string name="admin_current_role_label">Current role:</string>
+    <string name="admin_role_master_label">MASTER</string>
+    <string name="admin_role_user_label">USER (Car): %1$s</string>
+    <string name="admin_this_device_id_label">This device ID:</string>
+    <string name="admin_firebase_user_id_label">Firebase user ID:</string>
+
+    <string name="admin_remote_car_plate_for_device">Car plate for this device</string>
+    <string name="admin_configure_border_regions_button">Configure border GPS regions</string>
+
+    <string name="admin_border_regions_dialog_title">Border GPS regions</string>
+    <string name="admin_hk_section_title">Hong Kong (lat / lng)</string>
+    <string name="admin_macau_section_title">Macau (lat / lng)</string>
+    <string name="admin_china_section_title">China (lat / lng)</string>
+
+    <string name="admin_device_online">Online</string>
+    <string name="admin_device_offline">Offline</string>
+
+    <string name="admin_delete_device_button">Delete this device</string>
+
+    <!-- Calendar selector labels -->
+    <string name="calendar_select_calendar">Calendar</string>
+    <string name="calendar_main">Transpolink App Calendar</string>
+    <string name="calendar_website">Website Booking Calendar</string>
+
+    <!-- Logs: outsourcing toggle -->
+    <string name="logs_field_outsourced">Outsourced Service?</string>
+
+    <!-- Booking notifications toggle -->
+    <string name="admin_label_booking_notifications">New booking notifications</string>
+
+    <!-- Admin location service controls heading -->
+    <string name="admin_location_service_controls">Location service controls</string>
+
+    <!-- Admin permissions & actions for location service -->
+    <string name="admin_permission_granted">Granted</string>
+    <string name="admin_permission_denied">Denied</string>
+    <string name="admin_fine_location_permission">Fine location permission</string>
+    <string name="admin_background_location_permission">Background location permission</string>
+    <string name="admin_foreground_service_location_permission">Foreground service location permission</string>
+    <string name="admin_start_location_service">Start location service</string>
+    <string name="admin_open_app_logs_button">Open App Logs</string>
+    <string name="admin_app_logs_title">Notification History</string>
+    <string name="admin_app_logs_empty">No notification history yet.</string>
+    <string name="admin_logs_switch_title">Logs History</string>
+
+    <!-- Google Sign-In default client id injected by google-services -->
+    <string name="default_web_client_id">745005248108-gi1r2088eslmaj7kppgkn911buadhd4p.apps.googleusercontent.com</string>
+
+    <!-- Logout confirm dialog -->
+    <string name="logout">Logout</string>
+    <string name="logout_confirm">Are you sure you want to log out?</string>
+
+    <!-- Notifications -->
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_empty">No notifications</string>
+    <string name="notifications_badge_new">NEW</string>
+    <string name="notifications_badge_acked">ACK by %1$s</string>
+    <string name="notifications_badge_confirmed">Confirmed by %1$s</string>
+    <string name="notifications_acknowledge">Acknowledge</string>
+    <string name="notifications_confirm">Confirm</string>
+
+    <!-- Admin map hint -->
+    <string name="admin_map_hint_border_logs">Use the list icon in the top bar to view border crossing logs.</string>
+
+    <!-- Login screen -->
+    <string name="login_title">Login to Transpolink</string>
+    <string name="login_password_label">App password</string>
+    <string name="login_button">Login</string>
+    <string name="login_error_invalid_password">Wrong password</string>
+    <string name="login_device_nickname">Device nickname: %1$s</string>
+    <string name="login_master_password_hint">Ask Transpolink Admin for Master Password.</string>
+
+    <string name="admin_app_password_title">App login password</string>
+    <string name="admin_app_password_new_label">New app password</string>
+    <string name="admin_app_password_change_button">Change app password</string>
+    <string name="admin_app_password_min_length_error">New app password must be at least %1$d characters.</string>
+    <string name="admin_app_password_confirm_title">Confirm password change</string>
+    <string name="admin_app_password_confirm_message">Press OK in %1$d second(s) to confirm password change.</string>
+    <string name="admin_app_password_saved">App login password updated</string>
+
+    <string name="calendar_by_hour_label">By hour</string>
+    <string name="calendar_yes">YES</string>
+    <string name="calendar_no">NO</string>
+    <string name="calendar_airport_transfer">Airport transfer</string>
+    <string name="calendar_flight_no_label">Flight no.</string>
+    <string name="calendar_pickup_airport_location_label">Pickup airport location</string>
+    <string name="calendar_stop_label">Stop %1$d</string>
+    <string name="calendar_remove">Remove</string>
+    <string name="calendar_add_stop">Add stop</string>
+    <string name="calendar_last_dropoff_destination_label">Last drop off destination</string>
+    <string name="calendar_car_count_label">How many cars (1-10 or manual)</string>
+    <string name="calendar_client_or_referral_label">Client or referral</string>
+    <string name="calendar_booking_color_label">Booking color</string>
+    <string name="calendar_booking_source_label">Booking source</string>
+    <string name="calendar_payment_status_label">Payment status</string>
+    <string name="calendar_price_currency_label">Price currency</string>
+    <string name="calendar_price_label">Price</string>
+    <string name="calendar_source_prefix">Source: %1$s</string>
+    <string name="calendar_payment_prefix">Payment: %1$s</string>
+    <string name="calendar_flight_prefix">Flight %1$s</string>
+    <string name="calendar_view">View</string>
+</resources>

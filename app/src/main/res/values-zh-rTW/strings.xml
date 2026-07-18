@@ -1,0 +1,411 @@
+<resources>
+    <string name="app_name">Transpolink</string>
+
+    <!-- Generic -->
+    <string name="back">返回</string>
+    <string name="master_only_page">此頁面僅供管理機使用</string>
+    <string name="master_only_tab">此分頁僅供管理機使用</string>
+
+    <!-- Tabs / bottom navigation -->
+    <string name="tab_logs">行程紀錄</string>
+    <string name="tab_summary">總結</string>
+    <string name="tab_client">客戶</string>
+    <string name="tab_calendar">行事曆</string>
+
+    <!-- Logs screen -->
+    <string name="logs_title">行程紀錄</string>
+    <string name="logs_new_log_hint">按「新增行程」建立新紀錄。</string>
+    <string name="logs_new_log_button">新增行程</string>
+    <string name="logs_last_log_label">試算表上的最後一筆紀錄：</string>
+    <string name="logs_no_logs">尚無紀錄。</string>
+    <string name="logs_tab_logs">行程紀錄</string>
+    <string name="logs_tab_fuel">油費</string>
+    <string name="logs_tab_expenses">開支</string>
+    <string name="logs_tab_view_all">全部記錄</string>
+
+    <!-- Language popup on Logs header -->
+    <string name="lang_menu_title">語言</string>
+    <string name="lang_english">English</string>
+    <string name="lang_chinese">中文</string>
+
+    <!-- Summary screen -->
+    <string name="summary_title">總結</string>
+    <string name="summary_tab_company">公司</string>
+    <string name="summary_tab_fuel">油費</string>
+    <string name="summary_tab_drivers">司機</string>
+    <string name="summary_tab_shareholders">股東</string>
+    <string name="summary_company_main">主要總結（澳門幣）</string>
+    <string name="summary_year">年份</string>
+    <string name="summary_car_plate">車牌號碼</string>
+    <string name="summary_totals_for">%1$s 年（%2$s）的總數</string>
+    <string name="summary_totals_for_month">%1$s 年 / %2$s（%3$s）的總數</string>
+    <string name="summary_no_data">此條件沒有總結資料。</string>
+    <string name="summary_gross">總收入（澳門幣）</string>
+    <string name="summary_cost_no_fuel">不含油費成本（澳門幣）</string>
+    <string name="summary_fuel_cost">油費成本（澳門幣）</string>
+    <string name="summary_total_expenses">總開支（澳門幣）</string>
+    <string name="summary_net_profit">淨利潤（澳門幣）</string>
+    <string name="summary_fuel_title">油費分析（澳門幣）</string>
+    <string name="summary_month">月份</string>
+
+    <!-- Client screen -->
+    <string name="client_title">客戶紀錄</string>
+    <string name="client_loading">正在載入客戶資料…</string>
+    <string name="client_select_label">選擇客戶</string>
+    <string name="client_placeholder_loading">正在載入客戶資料…</string>
+    <string name="client_placeholder_tap">點擊選擇客戶</string>
+    <string name="client_no_client_selected">請先選擇客戶以查看紀錄。</string>
+    <string name="client_no_records">此客戶暫無紀錄。</string>
+    <string name="client_load_more">載入更多</string>
+    <string name="client_showing_records">顯示 %1$d 筆紀錄（客戶：%2$s）</string>
+    <string name="client_time">時間：%1$s - %2$s</string>
+    <string name="client_price">價格：%1$s</string>
+    <string name="client_total_cost">總成本：%1$s</string>
+    <string name="client_gross">毛利：%1$s</string>
+    <string name="client_profit">利潤：%1$s</string>
+
+    <!-- Calendar screen -->
+    <string name="calendar_month_label">%1$s %2$d</string>
+    <string name="calendar_show_holidays">顯示澳門公眾假期</string>
+    <string name="calendar_error_loading">載入行事曆時發生錯誤：%1$s</string>
+    <string name="calendar_events_for">%1$s 的事件</string>
+    <string name="calendar_no_events">此日期沒有事件。</string>
+    <string name="calendar_event_time">時間：%1$s - %2$s</string>
+    <string name="calendar_event_car">車輛：%1$s</string>
+    <string name="calendar_event_driver">司機：%1$s</string>
+    <string name="calendar_event_notes">備註：%1$s</string>
+
+    <!-- Admin settings (Traditional Chinese) -->
+    <string name="admin_settings_title">裝置設定</string>
+    <string name="admin_language_label">語言：</string>
+    <string name="admin_language_english">English</string>
+    <string name="admin_language_chinese">中文</string>
+    <string name="admin_role_label">請選擇此手機是管理機或車輛用戶：</string>
+    <string name="admin_device_master">此裝置為管理機</string>
+    <string name="admin_user_mode_label">車輛模式：</string>
+    <string name="admin_car_plate">車牌號碼</string>
+    <string name="admin_reset_car_plate">重設車牌</string>
+    <string name="admin_test_gps">測試 GPS 追蹤</string>
+    <string name="admin_save_device_settings">儲存裝置設定</string>
+    <string name="admin_remote_control_title">車輛遠端控制</string>
+    <string name="admin_car_plate_to_control">要控制的車牌</string>
+    <string name="admin_tracking_enabled">啟用此車的追蹤</string>
+    <string name="admin_gps_update_interval">GPS 更新間隔：%1$d 分鐘</string>
+    <string name="admin_border_regions_label">邊境區域（緯度與經度範圍）：</string>
+    <string name="admin_hk_latitude_band">香港緯度範圍</string>
+    <string name="admin_hk_min_lat">香港最小緯度</string>
+    <string name="admin_hk_max_lat">香港最大緯度</string>
+    <string name="admin_hk_longitude_band">香港經度範圍</string>
+    <string name="admin_hk_min_lng">香港最小經度</string>
+    <string name="admin_hk_max_lng">香港最大經度</string>
+    <string name="admin_macau_latitude_band">澳門緯度範圍</string>
+    <string name="admin_macau_min_lat">澳門最小緯度</string>
+    <string name="admin_macau_max_lat">澳門最大緯度</string>
+    <string name="admin_macau_longitude_band">澳門經度範圍</string>
+    <string name="admin_macau_min_lng">澳門最小經度</string>
+    <string name="admin_macau_max_lng">澳門最大經度</string>
+    <string name="admin_china_rectangle">中國大陸區域（緯度與經度）</string>
+    <string name="admin_china_min_lat">中國最小緯度</string>
+    <string name="admin_china_max_lat">中國最大緯度</string>
+    <string name="admin_china_min_lng">中國最小經度</string>
+    <string name="admin_china_max_lng">中國最大經度</string>
+    <string name="admin_save_control">儲存此車的控制設定</string>
+    <string name="admin_clear_offline_cars">清除離線車輛（超過 30 分鐘）</string>
+
+    <!-- Admin settings extra labels for role/device info and border regions -->
+    <string name="admin_current_role_label">目前模式：</string>
+    <string name="admin_role_master_label">管理機</string>
+    <string name="admin_role_user_label">用戶（車）：%1$s</string>
+    <string name="admin_this_device_id_label">本裝置 ID：</string>
+    <string name="admin_firebase_user_id_label">Firebase 用戶 ID：</string>
+
+    <string name="admin_remote_car_plate_for_device">此裝置對應的車牌</string>
+    <string name="admin_configure_border_regions_button">設定邊境 GPS 區域</string>
+
+    <string name="admin_border_regions_dialog_title">邊境 GPS 區域</string>
+    <string name="admin_hk_section_title">香港（緯度／經度）</string>
+    <string name="admin_macau_section_title">澳門（緯度／經度）</string>
+    <string name="admin_china_section_title">中國大陸（緯度／經度）</string>
+
+    <string name="admin_remote_plate_warning_title">警告</string>
+    <string name="admin_remote_plate_warning_message">用戶需要重新啟動 App 才可同步 GPS 位置</string>
+
+    <!-- Calendar extra strings for booking UI -->
+    <string name="calendar_time_not_set">尚未設定時間</string>
+    <string name="calendar_driver_car_not_set">尚未設定司機/車輛</string>
+    <string name="calendar_badge_cancelled">已取消</string>
+    <string name="calendar_badge_outsourced">外包</string>
+    <string name="calendar_badge_own_car">TranspoLink 車輛</string>
+
+    <string name="calendar_edit">編輯</string>
+    <string name="calendar_close">關閉</string>
+    <string name="calendar_booking_title">預約詳情</string>
+
+    <string name="calendar_field_date">日期：%1$s</string>
+    <string name="calendar_field_type">類型：%1$s</string>
+    <string name="calendar_field_ownership">擁有權：%1$s</string>
+    <string name="calendar_field_start_time">開始時間：%1$s</string>
+    <string name="calendar_field_end_time">結束時間：%1$s</string>
+    <string name="calendar_field_car_plate">車牌號碼：%1$s</string>
+    <string name="calendar_field_driver">司機：%1$s</string>
+    <string name="calendar_field_pickup">接送地點：%1$s</string>
+    <string name="calendar_field_dropoff">放下地點：%1$s</string>
+    <string name="calendar_field_start_location">起始地點：%1$s</string>
+    <string name="calendar_field_client">客戶：%1$s</string>
+    <string name="calendar_field_phone">電話：%1$s</string>
+    <string name="calendar_field_status">狀態：%1$s</string>
+    <string name="calendar_field_notes_label">備註：</string>
+
+    <string name="calendar_ownership_outsourced">外包車輛</string>
+    <string name="calendar_ownership_own">TranspoLink 車輛</string>
+
+    <!-- Logs confirmation dialog & list formatting -->
+    <string name="logs_confirm_date">日期：%1$s</string>
+    <string name="logs_confirm_car">車牌：%1$s</string>
+    <string name="logs_confirm_driver">司機：%1$s</string>
+    <string name="logs_confirm_price">價格：%1$s %2$s</string>
+
+    <string name="logs_list_header">日期：%1$s | 車牌：%2$s | 司機：%3$s</string>
+    <string name="logs_time_range">時間：%1$s - %2$s%3$s</string>
+    <string name="logs_by_hour_suffix">（包鐘）</string>
+    <string name="logs_by_hour_service">包鐘服務</string>
+    <string name="logs_price_line">價格：%1$s %2$s</string>
+    <string name="logs_costs_line">成本 - 司機：%1$s %2$s，過路費：%3$s %4$s，其它：%5$s %6$s</string>
+    <string name="logs_client_line">客戶：%1$s</string>
+    <string name="logs_pickup_line">接載地點：%1$s</string>
+    <string name="logs_dropoff_line">落客地點：%1$s</string>
+    <string name="logs_notes_line">備註：%1$s</string>
+
+    <string name="logs_new_log_title">新增行程</string>
+    <string name="logs_field_date">日期（yyyy-mm-dd）</string>
+    <string name="logs_field_car_plate">車牌號碼</string>
+    <string name="logs_dialog_saved_title">已儲存行程記錄</string>
+    <string name="logs_field_driver">司機</string>
+    <string name="logs_field_client">客戶（可選擇或輸入）</string>
+    <string name="logs_field_pickup">上車地點</string>
+    <string name="logs_field_dropoff">落客地點</string>
+    <string name="logs_field_by_hour">是否包鐘？</string>
+    <string name="logs_field_start_time">開始時間（例如 10:00）</string>
+    <string name="logs_field_end_time">結束時間（例如 12:00）</string>
+    <string name="logs_section_price">車價（K–L）</string>
+    <string name="logs_field_price_currency">車價貨幣</string>
+    <string name="logs_field_price_amount">包鐘／總車價</string>
+    <string name="logs_section_driver_cost">司機成本（O–P）</string>
+    <string name="logs_field_driver_cost">司機成本</string>
+    <string name="logs_field_driver_cost_currency">司機成本貨幣</string>
+    <string name="logs_section_toll_cost">過路費（Q–R）</string>
+    <string name="logs_field_toll_cost">過路費</string>
+    <string name="logs_field_toll_cost_currency">過路費貨幣</string>
+    <string name="logs_section_other_cost">其他費用（S–T）</string>
+    <string name="logs_field_other_cost">其他費用</string>
+    <string name="logs_field_other_cost_currency">其他費用貨幣</string>
+    <string name="logs_field_notes">備註（W）</string>
+    <string name="logs_button_cancel">取消</string>
+    <string name="logs_button_save">儲存</string>
+
+    <!-- Fuel screen -->
+    <string name="fuel_title">加油記錄</string>
+    <string name="fuel_field_date">日期（yyyy-mm-dd）</string>
+    <string name="fuel_field_car_plate">車牌號碼（可選擇或輸入）</string>
+    <string name="fuel_field_currency">貨幣</string>
+    <string name="fuel_field_amount">金額</string>
+    <string name="fuel_field_litres_optional">公升（可留空）</string>
+    <string name="fuel_button_select_photo">選擇／拍攝收據相片</string>
+    <string name="fuel_receipt_selected">已選擇收據</string>
+    <string name="fuel_receipt_none">沒有收據</string>
+    <string name="fuel_button_save">儲存</string>
+    <string name="fuel_last_log_label">工作表上的最後一筆加油記錄：</string>
+    <string name="fuel_no_logs">暫時沒有加油記錄。</string>
+    <string name="fuel_dialog_saved_title">已儲存加油記錄</string>
+    <string name="fuel_confirm_date">日期：%1$s</string>
+    <string name="fuel_confirm_car">車牌：%1$s</string>
+    <string name="fuel_confirm_amount">金額：%1$s %2$s</string>
+    <string name="fuel_confirm_litres">公升：%1$s</string>
+    <string name="fuel_list_header">%1$s | %2$s</string>
+    <string name="fuel_list_amount">金額：%1$s %2$s</string>
+    <string name="fuel_list_litres">公升：%1$s</string>
+
+    <!-- Expenses screen -->
+    <string name="expenses_title">開支</string>
+    <string name="expenses_tab_office">辦公室／一般</string>
+    <string name="expenses_tab_maintenance">車輛保養</string>
+
+    <string name="expenses_field_date">日期（yyyy-mm-dd）</string>
+    <string name="expenses_field_currency">貨幣</string>
+    <string name="expenses_field_amount">金額</string>
+    <string name="expenses_field_notes">備註</string>
+
+    <string name="expenses_receipt_title">收據相片（可選）</string>
+    <string name="expenses_button_select_photo">選擇／拍攝收據相片</string>
+    <string name="expenses_receipt_selected">已選擇收據</string>
+    <string name="expenses_receipt_none">沒有收據</string>
+
+    <!-- Office expenses -->
+    <string name="expenses_office_title">辦公室／一般開支</string>
+    <string name="expenses_office_field_category">分類（例如：租金、電話等）</string>
+    <string name="expenses_office_field_description">說明</string>
+    <string name="expenses_button_save_office">儲存辦公室開支</string>
+    <string name="expenses_office_last_label">工作表上的最後一筆辦公室開支：</string>
+    <string name="expenses_office_last_line">%1$s | %2$s | %3$s %4$s</string>
+    <string name="expenses_office_last_mop">澳門幣：%1$s</string>
+    <string name="expenses_office_last_notes">備註：%1$s</string>
+    <string name="expenses_office_saved_title">已儲存辦公室開支</string>
+    <string name="expenses_office_confirm_date">日期：%1$s</string>
+    <string name="expenses_office_confirm_category">分類：%1$s</string>
+    <string name="expenses_office_confirm_amount">金額：%1$s %2$s</string>
+    <string name="expenses_office_confirm_mop">澳門幣：%1$s</string>
+
+    <!-- Maintenance expenses -->
+    <string name="expenses_maint_title">車輛保養開支</string>
+    <string name="expenses_maint_field_car">車牌（可選擇或輸入）</string>
+    <string name="expenses_maint_field_category">分類（例如：輪胎、保養等）</string>
+    <string name="expenses_button_save_maint">儲存保養開支</string>
+    <string name="expenses_maint_last_label">工作表上的最後一筆保養開支：</string>
+    <string name="expenses_maint_last_line">%1$s | %2$s | %3$s | %4$s %5$s</string>
+    <string name="expenses_maint_last_mop">澳門幣：%1$s</string>
+    <string name="expenses_maint_last_notes">備註：%1$s</string>
+    <string name="expenses_maint_saved_title">已儲存保養開支</string>
+    <string name="expenses_maint_confirm_date">日期：%1$s</string>
+    <string name="expenses_maint_confirm_car">車牌：%1$s</string>
+    <string name="expenses_maint_confirm_category">分類：%1$s</string>
+    <string name="expenses_maint_confirm_amount">金額：%1$s %2$s</string>
+    <string name="expenses_maint_confirm_mop">澳門幣：%1$s</string>
+
+    <!-- Summary additions -->
+    <string name="summary_fuel_cost_total">總油費（澳門幣）</string>
+    <string name="summary_drivers_title">司機薪金總結（澳門幣）</string>
+    <string name="summary_driver_label">司機</string>
+    <string name="summary_monthly_salary_title">每月薪金</string>
+    <string name="summary_month_header">月份</string>
+    <string name="summary_driver_salary_header">司機薪金（澳門幣）</string>
+    <string name="summary_total_label">合計：</string>
+
+    <string name="summary_shareholders_title">股東分紅（公司淨利，澳門幣）</string>
+    <string name="summary_shareholders_eurico_header">Eurico 分紅</string>
+    <string name="summary_shareholders_dani_header">Dani 分紅</string>
+    <string name="summary_shareholders_net_header">淨利</string>
+
+    <!-- Admin map and border logs -->
+    <string name="refresh">重新整理</string>
+
+    <string name="admin_map_title_unlocked">管理機－即時地圖</string>
+    <string name="admin_map_title_locked">管理機－輸入主密碼</string>
+    <string name="admin_password_label">主密碼</string>
+    <string name="admin_password_wrong">密碼錯誤</string>
+    <string name="admin_unlock_button">解鎖管理地圖</string>
+    <string name="admin_lock_now">鎖定管理機</string>
+    <string name="admin_locked_state">管理機已鎖定</string>
+
+    <string name="admin_border_logs_title">過境紀錄</string>
+    <string name="admin_border_logs_add_test">新增測試過境紀錄</string>
+    <string name="admin_border_logs_empty">暫時沒有過境紀錄。</string>
+    <string name="admin_border_logs_notes_prefix">  備註：%1$s</string>
+
+    <!-- Calendar edit dialog & delete confirm -->
+    <string name="calendar_booking_save">儲存</string>
+    <string name="calendar_booking_delete">刪除</string>
+    <string name="calendar_booking_cancel">取消</string>
+    <string name="calendar_booking_new_title">新增預約</string>
+    <string name="calendar_booking_edit_title">編輯預約</string>
+
+    <string name="calendar_edit_date">日期（yyyy-mm-dd）</string>
+    <string name="calendar_edit_ownership_label">車輛擁有權</string>
+    <string name="calendar_trip_one_way">單程</string>
+    <string name="calendar_trip_by_hour">包鐘</string>
+    <string name="calendar_edit_trip_type_label">服務類型</string>
+    <string name="calendar_edit_start_time">開始時間（HH:mm）</string>
+    <string name="calendar_edit_end_time">結束時間（HH:mm，可隔日）</string>
+    <string name="calendar_edit_car_plate">車牌（可選擇或輸入）</string>
+    <string name="calendar_edit_driver">司機（可選擇或輸入）</string>
+    <string name="calendar_edit_pickup">上車地址</string>
+    <string name="calendar_edit_dropoff">落客地址</string>
+    <string name="calendar_edit_start_location">起點位置</string>
+    <string name="calendar_edit_client_name">客戶名稱（選填）</string>
+    <string name="calendar_edit_client_phone">客戶電話（選填）</string>
+    <string name="calendar_edit_notes">備註（選填）</string>
+
+    <string name="calendar_delete_button">刪除</string>
+    <string name="calendar_cancel_button">取消</string>
+    <string name="calendar_delete_title">刪除預約</string>
+    <string name="calendar_delete_message">確定要刪除這個預約嗎？</string>
+
+    <!-- Calendar: holidays info line for selected day -->
+    <string name="calendar_holidays_line">節假日：%1$s</string>
+
+    <!-- Admin live map: remaining labels -->
+    <string name="admin_live_map_header">管理機－即時地圖</string>
+    <string name="admin_refresh">重新整理</string>
+    <string name="admin_last_updated">最後更新時間：%1$s</string>
+    <string name="admin_last_updated_na">最後更新時間：無</string>
+    <string name="admin_lat_lng">緯度：%1$.6f，經度：%2$.6f</string>
+    <string name="admin_lat_lng_na">緯度/經度：無</string>
+    <string name="admin_remote_stale">遠端位置超過 6 分鐘未更新，隱藏標記</string>
+    <string name="admin_car_dropdown_label">要監看的車牌（Firebase）</string>
+    <string name="admin_no_cars_available">暫時沒有可用車輛</string>
+
+    <string name="logs_saving_message">正在儲存紀錄…</string>
+    <string name="logs_saved_title">已儲存紀錄</string>
+
+    <!-- Online/Offline status labels -->
+    <string name="admin_device_online">在線</string>
+    <string name="admin_device_offline">離線</string>
+
+    <!-- Notifications -->
+    <string name="notifications_title">通知</string>
+    <string name="notifications_empty">沒有通知</string>
+    <string name="notifications_badge_new">新通知</string>
+    <string name="notifications_badge_acked">已確認：%1$s</string>
+    <string name="notifications_badge_confirmed">已確定：%1$s</string>
+    <string name="notifications_acknowledge">確認</string>
+    <string name="notifications_confirm">確定</string>
+
+    <string name="logout">登出</string>
+    <string name="logout_confirm">你確定要登出嗎？</string>
+
+    <!-- Admin map hint -->
+    <string name="admin_map_hint_border_logs">使用頂部的清單圖示查看過境紀錄。</string>
+    <string name="admin_open_app_logs_button">開啟 App 紀錄</string>
+    <string name="admin_app_logs_title">通知歷史</string>
+    <string name="admin_app_logs_empty">暫時沒有通知歷史。</string>
+    <string name="admin_logs_switch_title">紀錄歷史</string>
+
+    <!-- Login screen -->
+    <string name="login_title">登入 Transpolink</string>
+    <string name="login_password_label">App 密碼</string>
+    <string name="login_button">登入</string>
+    <string name="login_error_invalid_password">密碼錯誤</string>
+    <string name="login_device_nickname">裝置名稱：%1$s</string>
+    <string name="login_master_password_hint">請向 Transpolink 管理員索取主密碼。</string>
+
+    <string name="admin_app_password_title">App 登入密碼</string>
+    <string name="admin_app_password_new_label">新 App 密碼</string>
+    <string name="admin_app_password_change_button">更改 App 密碼</string>
+    <string name="admin_app_password_min_length_error">新 App 密碼至少需要 %1$d 個字元。</string>
+    <string name="admin_app_password_confirm_title">確認更改密碼</string>
+    <string name="admin_app_password_confirm_message">請在 %1$d 秒後按「確定」以確認更改密碼。</string>
+    <string name="admin_app_password_saved">App 登入密碼已更新</string>
+
+    <string name="calendar_field_calendar">行事曆：%1$s</string>
+    <string name="calendar_badge_website">網站預約</string>
+    <string name="calendar_by_hour_label">包鐘</string>
+    <string name="calendar_yes">是</string>
+    <string name="calendar_no">否</string>
+    <string name="calendar_airport_transfer">機場接送</string>
+    <string name="calendar_flight_no_label">航班編號</string>
+    <string name="calendar_pickup_airport_location_label">機場接送地點</string>
+    <string name="calendar_stop_label">中途站 %1$d</string>
+    <string name="calendar_remove">移除</string>
+    <string name="calendar_add_stop">新增中途站</string>
+    <string name="calendar_last_dropoff_destination_label">最後下車地點</string>
+    <string name="calendar_car_count_label">車輛數量（1-10 或手動輸入）</string>
+    <string name="calendar_client_or_referral_label">客戶或轉介</string>
+    <string name="calendar_booking_color_label">預約顏色</string>
+    <string name="calendar_booking_source_label">預約來源</string>
+    <string name="calendar_payment_status_label">付款狀態</string>
+    <string name="calendar_price_currency_label">價格貨幣</string>
+    <string name="calendar_price_label">價格</string>
+    <string name="calendar_source_prefix">來源：%1$s</string>
+    <string name="calendar_payment_prefix">付款：%1$s</string>
+    <string name="calendar_flight_prefix">航班 %1$s</string>
+    <string name="calendar_view">查看</string>
+</resources>

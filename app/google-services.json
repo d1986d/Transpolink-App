@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "745005248108",
+    "firebase_url": "https://transpolink-test-default-rtdb.firebaseio.com",
+    "project_id": "transpolink-test",
+    "storage_bucket": "transpolink-test.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:745005248108:android:704a5bbc6ce4bdef5bf249",
+        "android_client_info": {
+          "package_name": "com.transpolink.logs"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "745005248108-gi1r2088eslmaj7kppgkn911buadhd4p.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.transpolink.logs",
+            "certificate_hash": "8fcfddea416e2b4d629013941ac896a7ed087eb6"
+          }
+        },
+        {
+          "client_id": "745005248108-rt8da2797qkoanot6ne907u772beu784.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-hWFchYxlk9aU4sOWlFM-ym13e1B0WQE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "745005248108-rt8da2797qkoanot6ne907u772beu784.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
+
